@@ -137,55 +137,268 @@ class _HomepageState extends State<Homepage> {
                 ),
               ],
             ),
+            // SingleChildScrollView(
+            //   scrollDirection: Axis.horizontal,
+            //   child: Row(
+            //     mainAxisAlignment: MainAxisAlignment.spaceAround,
+            //     children: [
+            //       Stack(
+            //         children: [
+            //           Image.asset("assets/images/l1.png", height: 290),
+            //           Positioned(
+            //             left: 12,
+            //             bottom: 90,
+            //             child: Text(
+            //               "Cheese Burger",
+            //               style: TextStyle(fontWeight: FontWeight.bold),
+            //             ),
+            //           ),
+            //         ],
+            //       ),
+            //       SizedBox(
+            //         width: 12,
+            //       ),
+            //       Stack(
+            //         children: [
+            //           Image.asset("assets/images/l2.png", height: 290),
+            //           Positioned(
+            //             left: 12,
+            //             bottom: 90,
+            //             child: Text(
+            //               "Beef Burger",
+            //               style: TextStyle(fontWeight: FontWeight.bold),
+            //             ),
+            //           ),
+            //         ],
+            //       ),
+            //       SizedBox(
+            //         width: 12,
+            //       ),
+            //       Stack(
+            //         children: [
+            //           Image.asset("assets/images/l3.png", height: 290),
+            //           Positioned(
+            //             left: 12,
+            //             bottom: 90,
+            //             child: Text(
+            //               "Biriyani",
+            //               style: TextStyle(fontWeight: FontWeight.bold),
+            //             ),
+            //           ),
+            //         ],
+            //       ),
+            //     ],
+            //   ),
+            // ),
+
             SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
-                  Stack(
-                    children: [
-                      Image.asset("assets/images/l1.png", height: 290),
-                      Positioned(
-                        left: 12,
-                        bottom: 90,
-                        child: Text(
-                          "Cheese Burger",
-                          style: TextStyle(fontWeight: FontWeight.bold),
+                  // Card 1
+                  Container(
+                    height: 200,
+                    width: 130,
+                    decoration: BoxDecoration(
+                      border: Border.all(color: Colors.blueGrey),
+                      borderRadius: BorderRadius.circular(20),
+                      color: Colors.orange.shade50,
+                    ),
+                    child: Column(
+                      children: [
+                        Stack(
+                          children: [
+                            Container(
+                              height: 150,
+                              width: 130,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(20),
+                                image: const DecorationImage(
+                                  image: AssetImage("assets/images/l1.png"),
+                                  fit: BoxFit.cover,
+                                ),
+                              ),
+                            ),
+
+                            const Positioned(
+                              top: 10,
+                              right: 10,
+                              child: Icon(
+                                Icons.favorite,
+                                color: Colors.pinkAccent,
+                              ),
+                            ),
+                            Positioned(
+                              bottom: 9,
+                              child: Container(
+                                padding: EdgeInsets.only(left: 5),
+                                height: 18,
+                                width: 65,
+                                decoration: BoxDecoration(
+                                  color: CupertinoColors.systemYellow,
+                                  borderRadius: BorderRadius.only(
+                                    bottomRight: Radius.circular(10),
+                                  ),
+                                ),
+                                child: Text(
+                                  "15% off",
+                                  style: TextStyle(fontWeight: FontWeight.bold),
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
-                      ),
-                    ],
-                  ),
-                  SizedBox(
-                    width: 12,
-                  ),
-                  Stack(
-                    children: [
-                      Image.asset("assets/images/l2.png", height: 290),
-                      Positioned(
-                        left: 12,
-                        bottom: 90,
-                        child: Text(
-                          "Beef Burger",
-                          style: TextStyle(fontWeight: FontWeight.bold),
-                        ),
-                      ),
-                    ],
-                  ),
-                  SizedBox(
-                    width: 12,
-                  ),
-                  Stack(
-                    children: [
-                      Image.asset("assets/images/l3.png", height: 290),
-                      Positioned(
-                        left: 12,
-                        bottom: 90,
-                        child: Text(
+                        Text(
                           "Biriyani",
                           style: TextStyle(fontWeight: FontWeight.bold),
                         ),
-                      ),
-                    ],
+                        Text(
+                          " Delivery fee over 50km",
+                          style: TextStyle(
+                            fontSize: 10,
+                            color: Colors.red,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  const SizedBox(width: 12),
+
+                  // Card 2
+                  Container(
+                    height: 200,
+                    width: 130,
+                    decoration: BoxDecoration(
+                      border: Border.all(color: Colors.blueGrey),
+                      borderRadius: BorderRadius.circular(20),
+                      color: Colors.orange.shade50,
+                    ),
+                    child: Column(
+                      children: [
+                        Stack(
+                          children: [
+                            Container(
+                              height: 150,
+                              width: 130,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(20),
+                                image: const DecorationImage(
+                                  image: AssetImage("assets/images/l2.png"),
+                                  fit: BoxFit.cover,
+                                ),
+                              ),
+                            ),
+
+                            const Positioned(
+                              top: 10,
+                              right: 10,
+                              child: Icon(
+                                Icons.favorite,
+                                color: Colors.pinkAccent,
+                              ),
+                            ),
+                            Positioned(
+                              bottom: 9,
+                              child: Container(
+                                height: 18,
+                                padding: EdgeInsets.only(left: 5),
+                                width: 65,
+                                decoration: BoxDecoration(
+                                  color: CupertinoColors.systemYellow,
+                                  borderRadius: BorderRadius.only(
+                                    bottomRight: Radius.circular(10),
+                                  ),
+                                ),
+                                  child:Text("20% off", style: TextStyle(fontWeight: FontWeight.bold, ),
+                              ),
+
+                            ),
+                            ),
+                        ]
+                        ),
+                        Text(
+                          "Fast Food",
+                          style: TextStyle(fontWeight: FontWeight.bold),
+                        ),
+                        Text(
+                          " Delivery fee over 50km",
+                          style: TextStyle(
+                            fontSize: 10,
+                            color: Colors.red,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  //Card 3
+                  Container(
+                    height: 200,
+                    width: 130,
+                    decoration: BoxDecoration(
+                      border: Border.all(color: Colors.blueGrey),
+                      borderRadius: BorderRadius.circular(20),
+                      color: Colors.orange.shade50,
+                    ),
+                    child: Column(
+                      children: [
+                        Stack(
+                          children: [
+                            Container(
+                              height: 150,
+                              width: 130,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(20),
+                                image: const DecorationImage(
+                                  image: AssetImage("assets/images/l3.png"),
+                                  fit: BoxFit.cover,
+                                ),
+                              ),
+                            ),
+                            const Positioned(
+                              top: 10,
+                              right: 10,
+                              child: Icon(
+                                Icons.favorite,
+                                color: Colors.pinkAccent,
+                              ),
+                            ),
+                            Positioned(
+                              bottom: 9,
+                              child: Container(
+                                height: 18,
+                                padding: EdgeInsets.only(left: 5),
+                                width: 65,
+                                decoration: BoxDecoration(
+                                  color: CupertinoColors.systemYellow,
+                                  borderRadius: BorderRadius.only(
+                                    bottomRight: Radius.circular(10),
+                                  ),
+                                ),
+                                child:Text("20% off", style: TextStyle(fontWeight: FontWeight.bold, ),
+                                ),
+
+                              ),
+                            ),
+                          ],
+                        ),
+                        Text(
+                          "BBQ Charcoal",
+                          style: TextStyle(fontWeight: FontWeight.bold),
+                        ),
+                        Text(
+                          " Delivery fee over 50km",
+                          style: TextStyle(
+                            fontSize: 10,
+                            color: Colors.red,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),

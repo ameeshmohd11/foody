@@ -13,7 +13,7 @@ class Bottomnavigationbar extends StatefulWidget {
 
 class _BottomnavigationbarState extends State<Bottomnavigationbar> {
   int currentIndex = 0; //initial position of the page
-  final List<Widget> pages = const[
+  final List<Widget> pages = const [
     Homepage(),
     Searchpage(),
     Cartpage(),
@@ -22,7 +22,6 @@ class _BottomnavigationbarState extends State<Bottomnavigationbar> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
       body: pages[currentIndex], //which page has to be changed accordingly
       bottomNavigationBar: BottomNavigationBar(
         currentIndex: currentIndex, //
@@ -38,10 +37,7 @@ class _BottomnavigationbarState extends State<Bottomnavigationbar> {
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: "Home"),
           BottomNavigationBarItem(icon: Icon(Icons.search), label: "Search"),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.shopping_cart),
-            label: "Cart",
-          ),
+          BottomNavigationBarItem(icon: Icon(Icons.shopping_cart), label: "Cart"),
         ],
       ),
     );
