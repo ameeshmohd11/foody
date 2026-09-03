@@ -1,5 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:foody/login.dart';
+import 'package:foody/signup.dart';
 import '../bottomnavigationbar.dart';
 import '../pages/home.dart';
 
@@ -21,7 +23,7 @@ class _SplashscrState extends State<Splashscr> {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(
-          builder: (context) => const Bottomnavigationbar(),
+          builder: (context) => const Loginpage(),
         ),
       );
     });

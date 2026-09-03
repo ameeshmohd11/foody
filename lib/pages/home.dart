@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:foody/profile/profile.dart';
 
 class Homepage extends StatefulWidget {
   const Homepage({super.key});
@@ -26,8 +27,12 @@ class _HomepageState extends State<Homepage> {
         centerTitle: false,
         foregroundColor: Colors.white,
         backgroundColor: Colors.deepOrange,
-
-        actions: [const Icon(CupertinoIcons.profile_circled)],
+// // Button
+        actions: [
+          IconButton(onPressed: () {
+            Navigator.push(context, MaterialPageRoute(builder: (context) => ProfilePage(),));
+          }, icon: Icon(CupertinoIcons.profile_circled))
+        ],
 
         actionsPadding: const EdgeInsets.all(7),
       ),

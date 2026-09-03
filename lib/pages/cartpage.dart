@@ -14,6 +14,26 @@ class _CartpageState extends State<Cartpage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(
+        // leading: GestureDetector(onTap:(){
+        //   Navigator.pop(context);
+        // },
+        // child: Icon(CupertinoIcons.back)),
+        title: Text(
+          "Cart",
+          style: TextStyle(
+            color: Colors.deepOrange,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        centerTitle: true,
+        actions: [
+          Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: Icon(Icons.menu_outlined),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(6),
@@ -39,6 +59,14 @@ class _CartpageState extends State<Cartpage> {
                 const SizedBox(height: 15),
 
 
+                ElevatedButton(
+                  onPressed: () {},
+                  child: Text("CHECKOUT"),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.deepOrange,
+                    foregroundColor: Colors.white,
+                  ),
+                ),
               ],
             ),
           ),
@@ -148,26 +176,20 @@ class _CartpageState extends State<Cartpage> {
                   CircleAvatar(
                     //first minus
                     backgroundColor: Colors.white,
-                    child: Icon(CupertinoIcons.minus, color: Colors.deepOrange,),
+                    child: Icon(CupertinoIcons.minus, color: Colors.deepOrange),
                     radius: 15,
                   ),
                   Text("1"), //text
                   CircleAvatar(
                     //second plus
-                     backgroundColor: Colors.deepOrange,
-                    child: Icon(CupertinoIcons.plus, color: Colors.white,),
+                    backgroundColor: Colors.deepOrange,
+                    child: Icon(CupertinoIcons.plus, color: Colors.white),
                     radius: 15,
                   ),
                 ],
               ),
             ),
           ),
-          // Arrow icon
-          // const Positioned(
-          //   right: 15,
-          //   bottom: 15,
-          //   child: Icon(Icons.add, color: Colors.deepOrange),
-          // ),
         ],
       ),
     );
